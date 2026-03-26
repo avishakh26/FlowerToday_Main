@@ -1,0 +1,116 @@
+/* General Styles */
+body.order-body {
+    background-color: #efd7e1; /* Light pink/lavender background from your screenshot */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+}
+
+/* Typography */
+.page-title {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    color: #333333; /* Sage green tone */
+    font-size: 2.5rem;
+}
+
+.back-link {
+   text-decoration: none;
+    color: #76a863;
+    font-weight: bold;
+    font-size: 1.0rem;
+}
+
+/* The Card */
+.order-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Price Section */
+.price-display {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333333;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.price-amount {
+    color: #76a863; /* Matching your Cart's total color */
+    font-size: 1.5rem;
+}
+
+/* Form Inputs */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333333;
+    font-weight: 600;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box; /* Ensures padding doesn't break width */
+}
+
+/* Buttons */
+.btn-primary, .btn-payment {
+    width: 100%;
+    background-color: #76a863;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    display: block;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover, .btn-payment:hover {
+    background-color: #7a8c5f;
+}
+
+/* Success Message */
+.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Error Message */
+.error-message {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+}

@@ -1,0 +1,138 @@
+/* General Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #efd7e1; /* Soft lavender-pink background */
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #2c2727;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+/* Header Styling */
+.cart-header {
+    margin-bottom: 30px;
+    border-bottom: 2px solid #333333;
+    padding-bottom: 10px;
+
+}
+
+.cart-header h1 {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    color: #333333; /* Sage green tone */
+    font-size: 2.5rem;
+    margin-top: 0; 
+    margin-bottom: 10px;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #76a863;
+    font-weight: bold;
+    font-size: 1.0rem;
+    margin-bottom: 0; /* Reduced from 10px */
+    display: inline-block; /* Helps margin apply correctly */
+}
+
+/* Cart Item Cards */
+.cart-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.item-info h3 {
+    color: #2c2727;
+    margin-bottom: 5px;
+}
+
+.price, .qty {
+    font-size: 0.95rem;
+    color: #2c2727;
+}
+
+.subtotal {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #333;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Buttons and Links */
+.delete-btn {
+    color: #cc4444;
+    font-size: 0.85rem;
+    text-decoration: none;
+    border: 1px solid #cc4444;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #cc4444;
+    color: #fff;
+}
+
+/* Summary Section */
+.cart-summary {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 30px;
+    text-align: right;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.total-row {
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.grand-total {
+    color: #76a863;
+    font-size: 1.8rem;
+    margin-left: 15px;
+}
+
+.checkout-btn {
+    background-color: #76a863; /* Matching your login button */
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    width: 100%;
+}
+
+.checkout-btn:hover {
+    background-color: #6d856a;
+}
+
+.empty-msg {
+    text-align: center;
+    background: white;
+    padding: 50px;
+    border-radius: 15px;
+}
+

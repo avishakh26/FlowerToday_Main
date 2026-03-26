@@ -1,0 +1,94 @@
+body {
+    background: #efd7e1;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    color: #333;
+}
+
+.header {
+    background:#c7e0bf;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+}
+
+h1{
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.title-area h1 {
+    margin-bottom: 5px; /* Pulls the slogan closer to the title */
+}
+
+.slogan {
+    font-size: 14px;
+    color: #2c2727; /* A softer gray color */
+    font-style: italic;
+    margin-top: 0;
+    font-weight: normal;
+}
+
+.nav { display: flex; gap: 15px; align-items:center; }
+
+.btn {
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    background: #fff;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* THE 6-COLUMN GRID */
+.flower-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+    padding: 30px 2%;
+}
+
+.flower-card {
+    background: #fff;
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.flower-card:hover { box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+
+.flower-card h3 { margin: 0 0 10px 0; font-size: 1.1rem; }
+
+.img-wrapper img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.desc { font-size: 0.9rem; color: #2c2727; height: 40px; overflow: hidden; }
+
+.price { font-weight: bold; margin: 10px 0; color: #222; }
+
+.out { color: #d9534f; font-weight: bold; font-size: 0.85rem; }
+
+.cart-btn {
+    width: 100%;
+    background: #eee;
+    border: 1px solid #ddd;
+    padding: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.cart-btn:hover:not(:disabled) { background: #e0e0e0; }
+
+.cart-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Responsive adjustments */
+@media (max-width: 1200px) { .flower-container { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 768px) { .flower-container { grid-template-columns: repeat(2, 1fr); } }
